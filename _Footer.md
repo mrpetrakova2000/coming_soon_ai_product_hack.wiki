@@ -1,7 +1,10 @@
 # Введение
 
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/63bbfc15-308a-49bb-ab23-f86d144607b0" alt="Пример изображения">
+</div>
+
 NapoleonPlan - это билет в мир без over- и under-стока для Вашего ритейл-бизнеса.
-![napoleonplan-high-resolution-logo-black-transparent](https://github.com/user-attachments/assets/63bbfc15-308a-49bb-ab23-f86d144607b0)
 
 
 
