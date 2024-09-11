@@ -1,5 +1,8 @@
 # Введение
+<div style="text-align: center;">
 <img src="https://github.com/user-attachments/assets/111cb45c-4676-4cc0-994f-d1aa76ccb9c7" width="300" height="300">
+</div>
+
 
 NapoleonPlan - это билет в мир без over- и under-стока для ритейл-бизнеса.
 
