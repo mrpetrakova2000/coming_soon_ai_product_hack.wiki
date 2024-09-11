@@ -1,5 +1,5 @@
 # Введение
-![napoleonplan-high-resolution-logo-black-transparent](https://github.com/user-attachments/assets/e246dc2e-0ddb-4ef0-a0c5-9e481812d5a6)
+![napoleonplan-high-resolution-logo-black-transparent](https://github.com/user-attachments/assets/111cb45c-4676-4cc0-994f-d1aa76ccb9c7)
 
 NapoleonPlan - это билет в мир без over- и under-стока для ритейл-бизнеса.
 
