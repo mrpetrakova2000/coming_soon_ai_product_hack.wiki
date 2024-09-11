@@ -1,9 +1,7 @@
 # Введение
 ![napoleonplan-high-resolution-logo-black-transparent](https://github.com/user-attachments/assets/e246dc2e-0ddb-4ef0-a0c5-9e481812d5a6)
 
-NapoleonPlan - это билет в мир без over- и under-стока для Вашего ритейл-бизнеса.
-
-
+NapoleonPlan - это билет в мир без over- и under-стока для ритейл-бизнеса.
 
 Интеграция решения с Вашими данными. Прогнозы, аналитика и кластеризация собраны вместе. Возможность прогнозирования спроса на новые товары. 
 
