@@ -1,4 +1,4 @@
-# Введение
+## Введение
 
 <img src="https://github.com/user-attachments/assets/111cb45c-4676-4cc0-994f-d1aa76ccb9c7" width="300" height="300">
 
@@ -25,7 +25,6 @@
 - [Прогнозирование в Купере](https://habr.com/ru/companies/kuper/articles/679792/)
 Прогнозирование заказа продуктов в магазинах на неделю и час для расчёта количества сборщиков и курьеров.
 - [M5-Accuracy competition](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data) и [Разбор 1st и 2nd place solution](https://youtu.be/_foebrdyREI?si=6LUYfhxG0DjT-052)
-Самое известное соревнование по предсказанию спроса на Kaggle
 - [Sibur Challenge 2021]( https://github.com/aizakharov94/sibur_challenge_2021)
 Хакатон по предсказанию продаж от Сибура
 2. Выбор стратегии для прогноза без исторических данных
