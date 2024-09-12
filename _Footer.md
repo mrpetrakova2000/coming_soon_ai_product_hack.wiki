@@ -22,25 +22,30 @@
 
 1. Поиск лучших практик при решении аналогичных задач, и выбор модели:
 
+Прогнозирование заказа продуктов в магазинах на неделю и час для расчёта количества сборщиков и курьеров
+
 - [Прогнозирование в Купере](https://habr.com/ru/companies/kuper/articles/679792/)
 
-Прогнозирование заказа продуктов в магазинах на неделю и час для расчёта количества сборщиков и курьеров
-- [M5-Accuracy competition](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data) и [Разбор 1st и 2nd place solution](https://youtu.be/_foebrdyREI?si=6LUYfhxG0DjT-052)
-
 Самое известное соревнование по предсказанию спроса
-- [Sibur Challenge 2021](https://github.com/aizakharov94/sibur_challenge_2021/tree/main)
+
+- [M5-Accuracy competition](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data) и [Разбор 1st и 2nd place solution](https://youtu.be/_foebrdyREI?si=6LUYfhxG0DjT-052)
 
 Хакатон по предсказанию продаж от Сибура
 
+- [Sibur Challenge 2021](https://github.com/aizakharov94/sibur_challenge_2021/tree/main)
+
 2. Выбор стратегии для прогноза без исторических данных
 
-> см. "Прогнозирование в Купере"
+см. "Прогнозирование в Купере"
 
 [Разбор подхода, основанного на look-alike](https://medium.com/artefact-engineering-and-data-science/how-did-we-predict-sales-for-products-with-almost-no-historical-data-launches-d116e37eec44)
 
 [Тоже look-alike, но с помощью кастомной модели](https://ieeexplore.ieee.org/document/9442603)
 
-3. Возможность интеграции с другими сервисами компании.
+3. Возможность интеграции с другими сервисами компании
+
+
+
 4. !!
 
 Сегодня самой распространенной моделью при предсказании спроса является LightGBM. Мы использовали именно ее из-за быстроты, легкости и качества предсказаний. 
