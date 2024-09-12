@@ -18,9 +18,9 @@
 
 ## Ресерч
 Нашей целью было не только решить базовую задачу прогнозирования, но и понять, какие ценные инновации мы можем внедрить в конечный продукт.
-Поэтому наше исследование шло по нескольким направлениям:
+Поэтому исследование шло по нескольким направлениям:
 
-1. Поиск лучших практик при решении аналогичных задач и выбор модели:
+1. Поиск лучших практик при решении аналогичных задач, и выбор модели:
 
 - [Прогнозирование в Купере](https://habr.com/ru/companies/kuper/articles/679792/)
 
@@ -28,7 +28,7 @@
 - [M5-Accuracy competition](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data) и [Разбор 1st и 2nd place solution](https://youtu.be/_foebrdyREI?si=6LUYfhxG0DjT-052)
 
 Самое известное соревнование по предсказанию спроса
-- [Sibur Challenge 2021]( https://github.com/aizakharov94/sibur_challenge_2021)
+- [Sibur Challenge 2021](https://github.com/aizakharov94/sibur_challenge_2021/tree/main)
 
 Хакатон по предсказанию продаж от Сибура
 
